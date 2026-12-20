@@ -34,7 +34,7 @@
 
 ## 타이포그래피
 
-원문의 figmaSans 및 figmaMono는 전용 글꼴이다. 사용 권한이 없는 경우 Inter 또는 시스템 sans, JetBrains Mono 또는 시스템 monospace를 사용한다. 한글은 시스템 한글 글꼴로 대체한다. 실제 글꼴 파일을 추가할 때는 라이선스를 확인한다.
+사용자가 지정한 Pretendard Variable을 모든 제목과 본문에 사용한다. 공식 Pretendard v1.3.9 가변 다이나믹 서브셋 웹폰트를 불러온다. 로딩 실패 시 시스템 sans로 대체한다. 영문 분류와 캡션에는 기존 고정폭 글꼴 규칙을 유지한다. 라이선스 및 출처는 https://github.com/orioncactus/pretendard 에서 확인한다.
 
 | 역할 | 크기 | 굵기 | 행간 | 자간 |
 | --- | ---: | ---: | ---: | ---: |
