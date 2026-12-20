@@ -2,16 +2,16 @@
 
 /* Portfolio design system — see DESIGN.md */
 :root {
-  --primary: #000000;
-  --on-primary: #ffffff;
-  --ink: #000000;
-  --canvas: #ffffff;
-  --inverse-canvas: #000000;
-  --inverse-ink: #ffffff;
-  --on-inverse-soft: #ffffff;
-  --hairline: #e6e6e6;
-  --hairline-soft: #f1f1f1;
-  --surface-soft: #f7f7f5;
+  --primary: #f4f1eb;
+  --on-primary: #303030;
+  --ink: #f4f1eb;
+  --canvas: #303030;
+  --inverse-canvas: #f4f1eb;
+  --inverse-ink: #303030;
+  --on-inverse-soft: #303030;
+  --hairline: #85817c;
+  --hairline-soft: #555555;
+  --surface-soft: #383838;
   --block-lime: #dceeb1;
   --block-lilac: #c5b0f4;
   --block-cream: #f4ecd6;
@@ -41,9 +41,12 @@
   --radius-pill: 50px;
   --radius-full: 9999px;
   --content-width: 1280px;
+  --muted: #d2cfca;
+  --editorial-weight: 800;
+  --radius-art: 2px;
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { font-family: var(--font-sans); font-kerning: normal; }
+html { color-scheme: dark; font-family: var(--font-sans); font-kerning: normal; }
 body { margin: 0; background: var(--canvas); color: var(--ink); font-size: 18px; font-weight: 320; line-height: 1.45; letter-spacing: -0.26px; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
@@ -64,20 +67,20 @@ a { color: inherit; }
 .ds-button-primary { background: var(--primary); color: var(--on-primary); }
 .ds-button-secondary { background: var(--canvas); color: var(--ink); }
 .ds-button:active { transform: scale(0.98); }
-.ds-button-promo { background: var(--accent-magenta); color: var(--ink); }
+.ds-button-promo { background: var(--accent-magenta); color: var(--on-primary); }
 .ds-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 0; border-radius: var(--radius-full); background: var(--surface-soft); color: var(--ink); cursor: pointer; }
 .ds-icon-button-inverse { background: rgba(255,255,255,0.16); color: var(--inverse-ink); }
 .ds-card { background: var(--canvas); color: var(--ink); border: 1px solid var(--hairline); border-radius: var(--radius-lg); padding: var(--space-lg); }
 .ds-input { min-height: 48px; padding: 12px 14px; background: var(--canvas); color: var(--ink); border: 1px solid var(--hairline); border-radius: var(--radius-md); font: inherit; }
-.ds-color-block { padding: var(--space-xxl); border-radius: var(--radius-lg); color: var(--ink); }
+.ds-color-block { padding: var(--space-xxl); border-radius: var(--radius-lg); color: var(--on-inverse-soft); }
 .ds-lime { background: var(--block-lime); }
 .ds-lilac { background: var(--block-lilac); }
 .ds-cream { background: var(--block-cream); }
 .ds-pink { background: var(--block-pink); }
 .ds-mint { background: var(--block-mint); }
 .ds-coral { background: var(--block-coral); }
-.ds-navy { background: var(--block-navy); color: var(--inverse-ink); }
-.ds-image { display: block; max-width: 100%; height: auto; border-radius: var(--radius-md); }
+.ds-navy { background: var(--block-navy); color: var(--ink); }
+.ds-image { display: block; max-width: 100%; height: auto; border-radius: var(--radius-art); }
 @media (max-width: 768px) {
   .ds-container { width: calc(100% - 2 * var(--space-lg)); }
   .ds-color-block { border-radius: 0; padding: var(--space-lg); }
