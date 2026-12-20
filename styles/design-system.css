@@ -1,3 +1,5 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+
 /* Portfolio design system — see DESIGN.md */
 :root {
   --primary: #000000;
@@ -20,7 +22,7 @@
   --accent-magenta: #ff3d8b;
   --semantic-success: #1ea64a;
   --overlay-scrim: #000000;
-  --font-sans: "Inter", system-ui, -apple-system, "Malgun Gothic", sans-serif;
+  --font-sans: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
   --space-hair: 1px;
   --space-xxs: 4px;
