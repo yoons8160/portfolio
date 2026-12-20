@@ -8,29 +8,163 @@
 <link rel="stylesheet" href="styles/design-system.css">
 <link rel="stylesheet" href="styles/portfolio.css">
 </head>
-<body>
+<body id="top">
 <a class="skip-link" href="#main">본문 바로가기</a>
-<header class="site-header"><div class="ds-container header-inner">
-<a class="brand" href="index.html" aria-label="김윤아 포트폴리오 홈">김윤아<span> / Environment 3D Artist</span></a>
-<nav aria-label="주 메뉴"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
-</div></header>
+<header class="cover ds-container" aria-label="포트폴리오 표지">
+  <div class="cover-meta">
+    <a class="brand" href="index.html">김윤아 <span>Portfolio</span></a>
+    <span class="cover-role">Environment 3D Artist</span>
+  </div>
+  <div class="cover-art">
+    <div class="cover-object cover-object-left" aria-hidden="true"><img class="ds-image" src="assets/shield-angle.webp" alt="" width="564" height="714" loading="eager" decoding="async"></div>
+    <h1 class="cover-title" aria-label="Portfolio"><span>PORT</span><span>FOLIO</span></h1>
+    <div class="cover-object cover-object-right" aria-hidden="true"><img class="ds-image" src="assets/totem-angle.webp" alt="" width="1065" height="1151" loading="eager" decoding="async"></div>
+  </div>
+  <nav class="cover-nav" aria-label="주 메뉴">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#contact">Contact</a>
+  </nav>
+</header>
 <main id="main" class="ds-container">
-<section class="intro" aria-labelledby="intro-title">
-<h1 id="intro-title" class="ds-display-lg">Environment 3D Artist</h1>
-<p class="ds-body-lg">스타일라이즈드 게임 배경과 환경 오브젝트를 제작하는 김윤아입니다.</p>
-</section>
-<article class="feature">
-<a href="projects/toyland-terrain.html" class="feature-link"><img class="ds-image" src="assets/toyland-terrain.webp" alt="다리, 길, 절벽, 나무와 건축물이 어우러진 스타일라이즈드 야외 지형" width="1920" height="1040" loading="eager" decoding="async"><div class="feature-info"><div><p class="ds-caption">TEAM PROJECT · ENVIRONMENT</p><h2 class="ds-headline">Toy Land — 야외 지형</h2><p class="ds-body-sm">졸업작품의 야외 지형과 전체 실루엣을 구성한 작업.</p></div><span class="ds-button ds-button-primary">프로젝트 보기 <span aria-hidden="true">↗</span></span></div></a>
+  <section class="about-section editorial-section" id="about" aria-labelledby="about-title">
+    <div class="about-visual"><img class="ds-image" src="assets/refrigerator-angle.webp" alt="토끼 귀가 달린 민트색 냉장고 프랍" width="788" height="1170" loading="lazy" decoding="async"></div>
+    <div class="about-content">
+      <h2 id="about-title" class="editorial-display">HELLO.</h2>
+      <p class="about-name">게임 배경 모델러 김윤아입니다.</p>
+      <p class="ds-body-lg">3년 7개월간 게임의 전투 배경과 환경 오브젝트를 제작해 왔습니다. 현재는 스타일라이즈드 PBR 배경 제작으로 작업 영역을 넓히고 있습니다.</p>
+      <a class="text-link" href="#work">작품 둘러보기 <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <section class="resume-section editorial-section" id="experience" aria-label="경력과 제작 역량">
+    <div class="resume-col">
+      <h2 class="editorial-heading">Experience</h2>
+      <p class="resume-period">2023.02 – 2026.09 · 3년 7개월</p>
+      <h3 class="resume-name">컴투스</h3>
+      <p class="ds-body-sm">서머너즈워: 천공의 아레나<br>3D 배경 모델링</p>
+    </div>
+    <div class="resume-col">
+      <h2 class="editorial-heading">Focus</h2>
+      <ul class="resume-list"><li>게임 배경 씬</li><li>환경 오브젝트 및 프랍</li><li>스타일라이즈드 모델링 · 텍스처</li></ul>
+    </div>
+    <div class="resume-col">
+      <h2 class="editorial-heading">Tools</h2>
+      <ul class="resume-list tools-list"><li>3ds Max</li><li>ZBrush</li><li>Substance Painter</li><li>Substance Designer</li><li>Photoshop</li><li>Unreal Engine</li><li>Marmoset Toolbag</li></ul>
+    </div>
+  </section>
+  <section class="work-section" id="work" aria-labelledby="work-title">
+    <div class="work-heading"><h2 class="editorial-display" id="work-title">WORK.</h2><p class="ds-body-sm">개인 작업 · 실무 작업 · 팀 프로젝트</p></div>
+    <article class="work-entry" id="shield">
+  <a class="work-link" href="projects/shield.html" aria-labelledby="title-shield">
+    <div class="work-gallery work-gallery-prop"><div class="work-image"><img class="ds-image" src="assets/shield-angle.webp" alt="나무 판자에 녹색 금속 테두리와 원형 장식이 있는 방패" width="564" height="714" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/shield-overview.webp" alt="방패의 정면, 측면, 후면 렌더" width="1920" height="1080" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="1번째 작품">01</p>
+      <h3 id="title-shield" class="ds-headline">Shield</h3>
+      <p class="work-category">개인 작업 · PROP</p>
+      <p class="ds-body-sm work-description">나무와 금속의 재질 대비, 판타지 방패의 실루엣과 디테일.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
 </article>
-<section class="work-section" id="work" aria-labelledby="work-title">
-<h2 class="ds-display-lg" id="work-title">Selected work</h2>
-<div class="work-grid"><article class="work-card"><a href="projects/summoners-war-environments.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/summoners-scene-01.webp" alt="청색 숲과 바위로 구성된 전투 배경 씬" width="1278" height="571" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PROFESSIONAL · ENVIRONMENT</p><h3 class="ds-headline">Summoners War — 배경 씬<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">테마에 따라 달라지는 전투 공간과 던전 배경.</p></div></a></article><article class="work-card"><a href="projects/toyland-boss-room.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/toyland-boss-room.webp" alt="장난감 모빌 조명과 아치형 건축이 있는 어두운 보스룸" width="1920" height="1039" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">TEAM PROJECT · ENVIRONMENT</p><h3 class="ds-headline">Toy Land — 보스룸<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">장난감 테마의 보스 전투 공간과 건축 요소.</p></div></a></article><article class="work-card"><a href="projects/summoners-war-objects.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/summoners-object-01.webp" alt="숲 테마 발판과 유적 환경 오브젝트 및 게임 적용 화면" width="1920" height="1080" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PROFESSIONAL · PROPS</p><h3 class="ds-headline">Summoners War — 환경 오브젝트<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">게임 내 건축물, 테마 오브젝트, 데코레이션 리소스.</p></div></a></article><article class="work-card"><a href="projects/potion-shovel.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/potion-shovel.webp" alt="주황색 녹색 청색 포션 병들과 나무 상자 및 삽을 함께 렌더링한 이미지" width="1920" height="1080" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PERSONAL · PROPS</p><h3 class="ds-headline">Potion &amp; Shovel<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">포션 3종과 삽을 구성한 스타일라이즈드 프랍 세트.</p></div></a></article><article class="work-card"><a href="projects/shield.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/shield-angle.webp" alt="나무 판자에 녹색 금속 테두리와 원형 장식이 있는 방패" width="564" height="714" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PERSONAL · PROP</p><h3 class="ds-headline">Shield<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">나무와 금속을 조합한 판타지 방패.</p></div></a></article><article class="work-card"><a href="projects/gun.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/gun-angle.webp" alt="파란색과 주황색의 판타지 리볼버 모델" width="1127" height="505" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PERSONAL · PROP</p><h3 class="ds-headline">Revolver<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">파란색과 주황색으로 구성된 스타일라이즈드 무기 모델.</p></div></a></article><article class="work-card"><a href="projects/totem.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/totem-angle.webp" alt="돌로 만든 토템과 기단 모델" width="1065" height="1151" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PERSONAL · PROP</p><h3 class="ds-headline">Totem<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">석재 조각과 마법 효과를 활용한 환경 프랍.</p></div></a></article><article class="work-card"><a href="projects/refrigerator.html" class="work-link"><div class="work-image"><img class="ds-image" src="assets/refrigerator-angle.webp" alt="토끼 귀가 달린 민트색 냉장고 프랍" width="788" height="1170" loading="lazy" decoding="async"></div><div class="work-meta"><p class="ds-caption">PERSONAL · PROP</p><h3 class="ds-headline">Refrigerator<span aria-hidden="true">↗</span></h3><p class="ds-body-sm">토끼 모티프를 활용한 냉장고 프랍.</p></div></a></article></div>
-</section>
-<section class="about-section ds-color-block ds-cream" id="about" aria-labelledby="about-title">
-<div><p class="ds-caption">ABOUT</p><h2 class="ds-display-lg" id="about-title">김윤아</h2><p class="ds-subhead">Environment 3D Artist</p></div>
-<div class="about-content"><p class="ds-body-lg">3년 7개월의 게임 배경 모델링 실무 경험을 바탕으로, 전투 배경과 환경 오브젝트를 제작해 왔습니다. 현재 스타일라이즈드 PBR 배경 제작으로 작업 영역을 넓히고 있습니다.</p>
-<dl class="about-details"><div><dt>경력</dt><dd>컴투스 · 서머너즈워: 천공의 아레나<br>2023.02 – 2026.09</dd></div><div><dt>주요 작업</dt><dd>배경 씬 · 환경 오브젝트 · 테마별 리소스</dd></div><div><dt>사용 툴</dt><dd>3ds Max · ZBrush · Substance Painter<br>Substance Designer · Photoshop · Unreal Engine</dd></div></dl></div></section>
+<article class="work-entry" id="gun">
+  <a class="work-link" href="projects/gun.html" aria-labelledby="title-gun">
+    <div class="work-gallery work-gallery-prop"><div class="work-image"><img class="ds-image" src="assets/gun-angle.webp" alt="파란색과 주황색의 판타지 리볼버 모델" width="1127" height="505" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/gun-overview.webp" alt="리볼버 렌더와 모델링 표현" width="1920" height="1080" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="2번째 작품">02</p>
+      <h3 id="title-gun" class="ds-headline">Revolver</h3>
+      <p class="work-category">개인 작업 · PROP</p>
+      <p class="ds-body-sm work-description">파란색과 주황색으로 구성한 스타일라이즈드 리볼버.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="potion-shovel">
+  <a class="work-link" href="projects/potion-shovel.html" aria-labelledby="title-potion-shovel">
+    <div class="work-gallery work-gallery-pair"><div class="work-image"><img class="ds-image" src="assets/potion-shovel.webp" alt="주황색 녹색 청색 포션 병들과 나무 상자 및 삽을 함께 렌더링한 이미지" width="1920" height="1080" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/potion-components.webp" alt="포션 3종과 삽의 개별 모델" width="902" height="507" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="3번째 작품">03</p>
+      <h3 id="title-potion-shovel" class="ds-headline">Potion &amp; Shovel</h3>
+      <p class="work-category">개인 작업 · PROPS</p>
+      <p class="ds-body-sm work-description">포션 3종과 삽, 각 오브젝트의 형태와 재질을 구성한 프랍 세트.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="totem">
+  <a class="work-link" href="projects/totem.html" aria-labelledby="title-totem">
+    <div class="work-gallery work-gallery-prop"><div class="work-image"><img class="ds-image" src="assets/totem-angle.webp" alt="돌로 만든 토템과 기단 모델" width="1065" height="1151" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/totem-overview.webp" alt="토템 텍스처, 모델링 및 완성 렌더" width="1920" height="1080" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="4번째 작품">04</p>
+      <h3 id="title-totem" class="ds-headline">Totem</h3>
+      <p class="work-category">개인 작업 · PROP</p>
+      <p class="ds-body-sm work-description">석재 조각과 마법 효과를 활용한 환경 프랍. 모델링과 텍스처 제작 자료.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="refrigerator">
+  <a class="work-link" href="projects/refrigerator.html" aria-labelledby="title-refrigerator">
+    <div class="work-gallery work-gallery-prop"><div class="work-image"><img class="ds-image" src="assets/refrigerator-angle.webp" alt="토끼 귀가 달린 민트색 냉장고 프랍" width="788" height="1170" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/refrigerator-overview.webp" alt="토끼 냉장고 세 가지 각도의 렌더" width="1920" height="1080" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="5번째 작품">05</p>
+      <h3 id="title-refrigerator" class="ds-headline">Refrigerator</h3>
+      <p class="work-category">개인 작업 · PROP</p>
+      <p class="ds-body-sm work-description">토끼 모티프의 냉장고. 외형과 내부, 여러 각도의 재질 표현.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="summoners-war-environments">
+  <a class="work-link" href="projects/summoners-war-environments.html" aria-labelledby="title-summoners-war-environments">
+    <div class="work-gallery work-gallery-grid"><div class="work-image"><img class="ds-image" src="assets/summoners-scene-01.webp" alt="청색 숲과 바위로 구성된 전투 배경 씬" width="1278" height="571" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/summoners-scene-02.webp" alt="전투 배경 씬" width="1278" height="572" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/summoners-scene-04.webp" alt="테마 배경 씬" width="1278" height="572" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/summoners-scene-09.webp" alt="테마 배경 씬" width="1279" height="572" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="6번째 작품">06</p>
+      <h3 id="title-summoners-war-environments" class="ds-headline">Summoners War — 배경 씬</h3>
+      <p class="work-category">실무 작업 · ENVIRONMENT</p>
+      <p class="ds-body-sm work-description">컴투스 재직 중 콜라보 테마 씬, 보스 전투 배경, 일반 던전 제작에 참여.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="summoners-war-objects">
+  <a class="work-link" href="projects/summoners-war-objects.html" aria-labelledby="title-summoners-war-objects">
+    <div class="work-gallery work-gallery-mosaic"><div class="work-image"><img class="ds-image" src="assets/summoners-object-01.webp" alt="숲 테마 발판과 유적 환경 오브젝트 및 게임 적용 화면" width="1920" height="1080" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/summoners-object-02.webp" alt="환경 오브젝트 제작 모음" width="1920" height="1080" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/summoners-object-03.webp" alt="환경 오브젝트 제작 모음" width="1920" height="1080" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="7번째 작품">07</p>
+      <h3 id="title-summoners-war-objects" class="ds-headline">Summoners War — 환경 오브젝트</h3>
+      <p class="work-category">실무 작업 · PROPS</p>
+      <p class="ds-body-sm work-description">게임 내 건축물, 테마 스킨, 라이딩 오브젝트 등 환경 리소스 제작에 참여.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="toyland-terrain">
+  <a class="work-link" href="projects/toyland-terrain.html" aria-labelledby="title-toyland-terrain">
+    <div class="work-gallery work-gallery-mosaic"><div class="work-image"><img class="ds-image" src="assets/toyland-terrain.webp" alt="다리, 길, 절벽, 나무와 건축물이 어우러진 스타일라이즈드 야외 지형" width="1920" height="1040" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/toyland-props.webp" alt="프로젝트에 사용된 환경 오브젝트 모음" width="1920" height="1080" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/toyland-graveyard.webp" alt="묘비와 식생이 배치된 야외 공간" width="1272" height="888" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="8번째 작품">08</p>
+      <h3 id="title-toyland-terrain" class="ds-headline">Toy Land — 야외 지형</h3>
+      <p class="work-category">팀 프로젝트 · ENVIRONMENT</p>
+      <p class="ds-body-sm work-description">졸업작품. 야외 지형의 전체 실루엣을 담당했으며 프랍 배치는 팀 공동 작업.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+<article class="work-entry" id="toyland-boss-room">
+  <a class="work-link" href="projects/toyland-boss-room.html" aria-labelledby="title-toyland-boss-room">
+    <div class="work-gallery work-gallery-pair"><div class="work-image"><img class="ds-image" src="assets/toyland-boss-room.webp" alt="장난감 모빌 조명과 아치형 건축이 있는 어두운 보스룸" width="1920" height="1039" loading="lazy" decoding="async"></div><div class="work-image"><img class="ds-image" src="assets/toyland-boss-assets.webp" alt="모빌 조명, 왕좌, 아치, 기둥 등 관련 건축 요소와 오브젝트" width="1920" height="1080" loading="lazy" decoding="async"></div></div>
+    <div class="work-meta">
+      <p class="work-order" aria-label="9번째 작품">09</p>
+      <h3 id="title-toyland-boss-room" class="ds-headline">Toy Land — 보스룸</h3>
+      <p class="work-category">팀 프로젝트 · ENVIRONMENT</p>
+      <p class="ds-body-sm work-description">장난감 테마의 보스 전투 공간과 관련 건축 오브젝트.</p>
+      <span class="work-action">작품 보기 <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>
+  </section>
 </main>
-<footer class="site-footer ds-container" id="contact"><div><h2 class="ds-headline">Contact</h2><p class="ds-body">김윤아 · Environment 3D Artist</p></div><a class="ds-button ds-button-primary" href="https://github.com/yoons8160">GitHub <span aria-hidden="true">↗</span></a></footer>
+<footer class="site-footer ds-container" id="contact">
+  <div><h2 class="editorial-heading">Contact</h2><p class="ds-body">김윤아 · Environment 3D Artist</p></div>
+  <div class="footer-links"><a class="text-link" href="https://github.com/yoons8160">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+</footer>
 </body>
 </html>
